@@ -1,0 +1,7 @@
+schema_version = 1
+
+[[checks]]
+id = "native-check"
+argv = ["scripts/check.sh"]
+coverage = ["Rust 형식·테스트·Clippy·릴리스 빌드와 예제 비교"]
+timeout_seconds = 1800
